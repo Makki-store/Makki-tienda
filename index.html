@@ -845,7 +845,7 @@ function renderProducts(){
         <p class="product-description">${product.description}</p>
         <div class="product-bottom">
           <span class="price">${money.format(product.price)}</span>
-          <button class="add-button" data-add="${product.id}"${product.agotado ? 'disabled' : ''}>${product.agotado ? 'AGOTADO' : 'AGREGAR AL CARRITO' </button>
+          <button class="add-button" data-add="${product.id}" ${product.agotado ? 'disabled' : ''}>${product.agotado ? 'AGOTADO' : 'AGREGAR AL CARRITO'}</button>
         </div>
       </div>
     </article>
